@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code settings
+.vscode/
+
+# Log files
+*.log
+
+# macOS files
+.DS_Store
