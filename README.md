@@ -111,17 +111,11 @@ The application performs the following tasks:
 
 ### Object Detection
 
-```markdown
 ![Object Detection](screenshots/detection.png)
-```
 
 ### Object Tracking
 
-```markdown
 ![Object Tracking](screenshots/tracking.png)
-```
-
----
 
 ## 🚀 Future Improvements
 
